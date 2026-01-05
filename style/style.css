@@ -27,7 +27,12 @@
     color: white ;
     font-size: 20px;
     font-weight: bolder;
+    cursor: pointer;
 
+}
+.section-heading{
+    max-width: 827px;
+    text-align: center;
 }
 /* main style  */
 header{
@@ -107,6 +112,7 @@ color: #FD6E0A;
     font-size: 20px;
     font-weight: bolder;
     margin-left: 30px;
+    cursor: pointer;
 
 
 }
@@ -117,4 +123,48 @@ box-shadow: 10px 10px 10px #757575;
 .btn:hover{
 box-shadow: 10px 10px 10px #757575;
 
+}
+#about{
+    padding-top: 127px;
+}
+#about .about-container{
+
+    width: 60%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding: 131px 157px;
+
+}
+.section-heading h2{
+ font-size: 35px;
+ font-weight: 700;
+ margin-bottom: 30px ;
+
+}
+.section-heading p{
+
+    color: #757575;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+
+}
+#about .about-container .about-info{
+    display: flex;
+    justify-content: space-around;
+}
+#about .about-container .about-info p{
+    line-height: 30px;
+    font-size: 20px;
+    color: #757575;
+
+
+}
+#about .about-container .about-info h4{
+    line-height: 30px;
+    font-size: 20px;
+    color: #474747;
+    font-weight: 700;
 }
